@@ -45,6 +45,16 @@
 ![VB.NET](https://img.shields.io/badge/VB.NET-5C2D91?style=for-the-badge&logo=dot-net&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%2321759B.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![CapCut](https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 ---
+**Languages:**
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+**Tools & Frameworks:**
+![WordPress](https://img.shields.io/badge/WordPress-%2321759B.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Elementor](https://img.shields.io/badge/Elementor-%2383173d.svg?style=for-the-badge&logo=Elementor&logoColor=white) ![Breakdance](https://img.shields.io/badge/Breakdance-Builder-%23000?style=for-the-badge) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+
+**AI Ecosystem & Platforms:**
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white) ![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Microsoft Copilot](https://img.shields.io/badge/Copilot-0078D4?style=for-the-badge&logo=microsoftcopilot&logoColor=white) ![Grok AI](https://img.shields.io/badge/Grok_AI-000000?style=for-the-badge&logo=x&logoColor=white) ![Blackbox AI](https://img.shields.io/badge/Blackbox_AI-000?style=for-the-badge)
+
+
 
 ### 📈 GitHub Stats
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=fokmoriwowowee&show_icons=true&theme=dark&hide_border=true&count_private=true)
@@ -53,8 +63,4 @@
 [TikTok](https://www.tiktok.com/@fokmori) | [Facebook](https://facebook.com/fokmoriwowowee)
 ### 🛠 Tech Stack
 
-**Languages:**
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-**Tools & Frameworks:**
-![WordPress](https://img.shields.io/badge/WordPress-%2321759B.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Elementor](https://img.shields.io/badge/Elementor-%2383173d.svg?style=for-the-badge&logo=Elementor&logoColor=white) ![Breakdance](https://img.shields.io/badge/Breakdance-Builder-%23000?style=for-the-badge) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
